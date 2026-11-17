@@ -3,9 +3,11 @@ package main
 import "fmt"
 
 func main() {
-	var mpira = [3]string{"Hi!", "Hello!", "Sasa!"}
+	var i = [3]int{1, 2, 3}
+	j := [5]int{4, 5, 6, 7, 8}
 
-	fmt.Println(mpira)
+	fmt.Println(i)
+	fmt.Println(j)
 }
 
 // pkgm + tab = package main func main() {}
