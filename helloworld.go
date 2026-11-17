@@ -1,29 +1,12 @@
-package main 
+package main
 
 import "fmt"
 
-func main () {
-	var i int = 567
-	var x int
-	var j string = "Sunny!"
-	var y string 
-	var t float32 = 65
-	var u float32
-	var c float64
-	var g bool
-	d := true
+func main() {
+	var mpira = [3]string{"Hi!", "Hello!", "Sasa!"}
 
-	fmt.Println(i)
-	fmt.Println(x)
-	fmt.Println(j)
-	fmt.Println(y)
-	fmt.Println(t)
-	fmt.Println(u)
-	fmt.Println(c)
-	fmt.Println(g)
-	fmt.Println(d)
+	fmt.Println(mpira)
 }
-
 
 // pkgm + tab = package main func main() {}
 // Go compact code
@@ -53,9 +36,36 @@ func main () {
 	fmt.Printf("The percentage of j is: %v%% and its Go-format is: %#v", j,j)
 } */
 
-// The default value for boolean is false 
+// The default value for boolean is false
 // The default value for integer is int
 // The default value for float is float64
 // Signed integers (int) stores both negative and positive values
-// Unsigned integers (uint) store non negative values only 
-// String values must be aurrounded by double quotes 
+// Unsigned integers (uint) store non negative values only
+// String values must be surrounded by double quotes
+
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	var i int = 567
+	var x int
+	var j string = "Sunny!"
+	var y string
+	var t float32 = 65
+	var u float32
+	var c float64
+	var g bool
+	d := true
+
+	fmt.Println(i)
+	fmt.Println(x)
+	fmt.Println(j)
+	fmt.Println(y)
+	fmt.Println(t)
+	fmt.Println(u)
+	fmt.Println(c)
+	fmt.Println(g)
+	fmt.Println(d)
+} */
