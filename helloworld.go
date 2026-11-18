@@ -3,11 +3,11 @@ package main
 import "fmt"
 
 func main() {
-	var i = [3]int{1, 2, 3}
-	j := [5]int{4, 5, 6, 7, 8}
+	var arr1 = [4]int{1, 2, 3, 4}
+	arr2 := []string{"Hello", "Hi!", "Sasa!"}
 
-	fmt.Println(i)
-	fmt.Println(j)
+	fmt.Println(len(arr1))
+	fmt.Println(len(arr2))
 }
 
 // pkgm + tab = package main func main() {}
@@ -71,3 +71,21 @@ func main () {
 	fmt.Println(g)
 	fmt.Println(d)
 } */
+
+//Array
+// var array_name = [6]datatype{values}
+// var array_name = [...]datatatype{values}
+// len(variable_name) prints the length of an array
+// initializaing only the second and the eighth element
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	arr := [10]int{1:156, 7:78}
+
+	fmt.Println(arr)
+} */
+
+// Slices are the same as arrays but more powerful and flexible 
