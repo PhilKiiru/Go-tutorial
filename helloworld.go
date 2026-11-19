@@ -1,13 +1,11 @@
-package main
+package main 
 
 import "fmt"
 
-func main() {
-	var arr1 = [4]int{1, 2, 3, 4}
-	arr2 := []string{"Hello", "Hi!", "Sasa!"}
+func main () {
+	arr1 := [20]int{1:10, 5:56, 19:57565}
 
-	fmt.Println(len(arr1))
-	fmt.Println(len(arr2))
+	fmt.Println(arr1)
 }
 
 // pkgm + tab = package main func main() {}
