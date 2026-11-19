@@ -1,11 +1,19 @@
-package main 
+package main
 
 import "fmt"
 
-func main () {
-	arr1 := [20]int{1:10, 5:56, 19:57565}
+func main() {
+	slicey := []int{}
 
-	fmt.Println(arr1)
+	fmt.Println(slicey)
+	fmt.Println(len(slicey))
+	fmt.Println(cap(slicey))
+
+	var slicey1 = []string{"Go", "Slices", "Are", "Powerful"}
+
+	fmt.Println(slicey1)
+	fmt.Println(len(slicey1))
+	fmt.Println(cap(slicey1))
 }
 
 // pkgm + tab = package main func main() {}
@@ -86,4 +94,6 @@ func main () {
 	fmt.Println(arr)
 } */
 
-// Slices are the same as arrays but more powerful and flexible 
+// Slices are the same as arrays but more powerful and flexible
+// len() function returns the length of the slice (number of elements in the slice)
+// cap() function returns the capacity of the slice (number of elements the slice can grow or shrink)
