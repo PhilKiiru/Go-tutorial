@@ -1,19 +1,13 @@
-package main
+package main 
 
 import "fmt"
 
-func main() {
-	slicey := []int{}
+func main () {
+	var slicey = []string{"I", "love", "Go", "Programming", "Language"}
 
 	fmt.Println(slicey)
 	fmt.Println(len(slicey))
 	fmt.Println(cap(slicey))
-
-	var slicey1 = []string{"Go", "Slices", "Are", "Powerful"}
-
-	fmt.Println(slicey1)
-	fmt.Println(len(slicey1))
-	fmt.Println(cap(slicey1))
 }
 
 // pkgm + tab = package main func main() {}
