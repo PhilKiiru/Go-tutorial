@@ -1,19 +1,17 @@
-package main
+package main 
 
 import "fmt"
 
-func main() {
-	slice1 := make([]int, 5, 10)
+func main () {
+	slice1 := []int{1,2,3,4}
+	slice2 := []int{5,6,7,8}
+	slice3 := append(slice1, slice2...)
+
+	fmt.Println(cap(slice3))
 
 	fmt.Println(slice1)
-	fmt.Println(len(slice1))
-	fmt.Println(cap(slice1))
-
-	slice2 := make([]int, 6)
-
 	fmt.Println(slice2)
-	fmt.Println(len(slice2))
-	fmt.Println(cap(slice2))
+	fmt.Println(slice3)
 }
 
 // pkgm + tab = package main func main() {}
@@ -131,7 +129,7 @@ func main () {
 // The make() function can also create a slice
 // syntax: slice_name := make([]type, length, capacity)
 // If the capacity parameter is not defined, it will be equal to length.
-// test work 
+// test work
 /* package main
 
 import "fmt"
@@ -148,4 +146,40 @@ func main() {
 	fmt.Println(slice2)
 	fmt.Println(len(slice2))
 	fmt.Println(cap(slice2))
+} */
+
+// append() function is usde to append elements to an end of a slice
+// When you append and the slice is full, Go automatically makes a bigger space, copies the items over, and adds the new ones.
+// Go makes the new space bigger than needed (roughly double for small slices), so the next few appends are fast.
+/* package main
+
+import "fmt"
+
+func main() {
+	slice1 := []int{1, 2, 3, 4, 5, 6, 7, 8, 9}
+	fmt.Println(slice1)
+	fmt.Println(len(slice1))
+	fmt.Println(cap(slice1))
+
+	slice2 := append(slice1, 10, 11)
+	fmt.Println(slice2)
+	fmt.Println(len(slice2))
+	fmt.Println(cap(slice2))
+} */
+
+// append() function is also used to append all elements of a slice to another slice 
+// The ... operator is used to append all elements of one slice to another slice and it's important.
+// test work
+/* package main 
+
+import "fmt"
+
+func main () {
+	slice1 := []int{1,2,3,4}
+	slice2 := []int{5,6,7,8}
+	slice3 := append(slice1, slice2...)
+
+	fmt.Println(slice1)
+	fmt.Println(slice2)
+	fmt.Println(slice3)
 } */
