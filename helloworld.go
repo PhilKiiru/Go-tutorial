@@ -1,13 +1,19 @@
-package main 
+package main
 
 import "fmt"
 
-func main () {
-	var slicey = []string{"I", "love", "Go", "Programming", "Language"}
+func main() {
+	slice1 := make([]int, 5, 10)
 
-	fmt.Println(slicey)
-	fmt.Println(len(slicey))
-	fmt.Println(cap(slicey))
+	fmt.Println(slice1)
+	fmt.Println(len(slice1))
+	fmt.Println(cap(slice1))
+
+	slice2 := make([]int, 6)
+
+	fmt.Println(slice2)
+	fmt.Println(len(slice2))
+	fmt.Println(cap(slice2))
 }
 
 // pkgm + tab = package main func main() {}
@@ -23,6 +29,7 @@ func main () {
 // %T is used to print the TYPE of arguments
 // %% is used to show the percentage
 // %#v is used to print the Go-syntax format of the value
+// Use Println for quick output and Printf when you want to control the layout.
 
 //test work
 /* func main () {
@@ -91,3 +98,54 @@ func main () {
 // Slices are the same as arrays but more powerful and flexible
 // len() function returns the length of the slice (number of elements in the slice)
 // cap() function returns the capacity of the slice (number of elements the slice can grow or shrink)
+
+//test work
+/* package main
+
+import "fmt"
+
+func main () {
+	var slicey = []string{"I", "love", "Go", "Programming", "Language"}
+
+	fmt.Println(slicey)
+	fmt.Println(len(slicey))
+	fmt.Println(cap(slicey))
+} */
+
+// one can create a slice by slicing an array
+// capacity = array length - start
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	arr := [6]int{10,11,12,13,14,15}
+	slice1 := arr[2:4]
+
+	fmt.Println("My slice is: ", slice1)
+	fmt.Println("The length of the slice is: ", len(slice1))
+	fmt.Println("The capacity of the slice is: ", cap(slice1))
+} */
+
+// The make() function can also create a slice
+// syntax: slice_name := make([]type, length, capacity)
+// If the capacity parameter is not defined, it will be equal to length.
+// test work 
+/* package main
+
+import "fmt"
+
+func main() {
+	slice1 := make([]int, 5, 10)
+
+	fmt.Println(slice1)
+	fmt.Println(len(slice1))
+	fmt.Println(cap(slice1))
+
+	slice2 := make([]int, 6)
+
+	fmt.Println(slice2)
+	fmt.Println(len(slice2))
+	fmt.Println(cap(slice2))
+} */
