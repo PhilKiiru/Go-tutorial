@@ -1,17 +1,22 @@
-package main 
+package main
 
 import "fmt"
 
-func main () {
-	slice1 := []int{1,2,3,4,5}
-	slice2 := []int{6,7,8,9,10}
-	slice3 := append(slice1, slice2...)
-
+func main() {
+	slice1 := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
 	fmt.Println(slice1)
-	fmt.Println(slice2)
-	fmt.Println(slice3)
-	fmt.Println(len(slice3))
-	fmt.Println(cap(slice3))
+	fmt.Println(len(slice1))
+	fmt.Println(cap(slice1))
+
+	neededNumbers := slice1[:len(slice1)-10]
+	numberCopy := make([]int, len(neededNumbers))
+	copy(numberCopy, neededNumbers)
+
+	fmt.Println(neededNumbers)
+	fmt.Println(numberCopy)
+	fmt.Println(len(numberCopy))
+	fmt.Println(cap(numberCopy))
+
 }
 
 // pkgm + tab = package main func main() {}
@@ -167,10 +172,10 @@ func main() {
 	fmt.Println(cap(slice2))
 } */
 
-// append() function is also used to append all elements of a slice to another slice 
+// append() function is also used to append all elements of a slice to another slice
 // The ... operator is used to append all elements of one slice to another slice and it's important.
 // test work
-/* package main 
+/* package main
 
 import "fmt"
 
@@ -182,4 +187,30 @@ func main () {
 	fmt.Println(slice1)
 	fmt.Println(slice2)
 	fmt.Println(slice3)
+	fmt.Println(len(slice3))
+	fmt.Println(cap(slice3))
+} */
+
+// :5 means slicing from the beginning of the slice up to index 5 (excluding index 5)
+// copy(destination, source)
+// test work 
+/* package main
+
+import "fmt"
+
+func main() {
+	slice1 := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+	fmt.Println(slice1)
+	fmt.Println(len(slice1))
+	fmt.Println(cap(slice1))
+
+	neededNumbers := slice1[:len(slice1)-10]
+	numberCopy := make([]int, len(neededNumbers))
+	copy(numberCopy, neededNumbers)
+
+	fmt.Println(neededNumbers)
+	fmt.Println(numberCopy)
+	fmt.Println(len(numberCopy))
+	fmt.Println(cap(numberCopy))
+
 } */
