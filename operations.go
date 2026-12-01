@@ -3,12 +3,13 @@ package main
 import "fmt"
 
 func main () {
-	var x int = 5
-	fmt.Printf("The value to base 2 is: %b \n", x)
+	var i int = 5 
+	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
 	fmt.Printf("The value of 3 to base 2 is: %03b \n", 3)
 
-	x &= 3
-	fmt.Printf("The value of x now using AND operator is: %03b \n",x)
+	i ^= 3
+
+	fmt.Printf("The value of i using the XOR operator is: %03b \n", i)
 }
 
 // Operators are used to perform oprations on values and variables.
@@ -23,4 +24,58 @@ func main () {
 
 //2. Assignment Operators
 // used to assign values to variables 
-// 
+// &= And assignment operator, x &= 3 is equivalent to x = x & 3\
+/* package main 
+
+import "fmt"
+
+func main () {
+	var x int = 5
+
+	fmt.Printf("The value of x to base 2 is: %b \n", x)
+	fmt.Printf("The value of 3 to base 2 is: %03b \n", 3)
+
+	x &= 3
+
+	fmt.Printf("The value of x now is: %03b \n", x)
+} */
+// Padding = adding extra characters on the left so the output has a fixed width.
+/* Rules:
+a. With 0, empty spots are filled with zeros.
+b. Without 0, they are filled with spaces.
+c. With -, the padding goes on the right.
+d. If the number is already longer than the width, nothing is added or cut.
+e. The value doesn't change, only how it looks. */
+
+// OR operator
+/* package main 
+
+import "fmt"
+
+func main () {
+	var i int = 6
+
+	fmt.Printf("The value of 6 to base 2 is: %04b \n", i) // 0110 
+	fmt.Printf("The value of 4 to base 2 is: %04b \n", 4) // 0100 
+
+	i |= 4
+
+	fmt.Printf("The value of i using the OR operator is: %04b \n", i) // 0110 | 0100 = 0110
+} */
+
+// XOR Operator (^=) - The rule: a result bit is 1 only if the two bits are different. If they're the same, it's 0.
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	var i int = 5 
+	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
+	fmt.Printf("The value of 3 to base 2 is: %03b \n", 3)
+
+	i ^= 3
+
+	fmt.Printf("The value of i using the XOR operator is: %03b \n", i)
+} */ 
+ 
