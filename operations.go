@@ -1,13 +1,14 @@
-package main 
-
+package main
 import "fmt"
+func main() {
 
-func main () {
-	var x int = 100
+  var x = 9
+  var y = 8
 
-	fmt.Println(x > 90 && x < 200) // true 
-	fmt.Println(x < 1 || x > 1000) // false 
-	fmt.Println(!(x > 60 && x > 1)) // false 
+  fmt.Printf("x = %b\n",x)
+  fmt.Printf("y = %b\n",y)
+    
+  fmt.Printf("x ^ y is %b\n",x ^ y)
 }
 
 // Operators are used to perform oprations on values and variables.
@@ -135,11 +136,12 @@ func main () {
 } */
 
 // 4. Logical Operators
+// used to determine the logic between variables and values
 // Logical and: && (AND) - returns true if both operands are true
 // Logical or: || (OR) - returns true if at least one operand is true
 // Logical not: ! (NOT) - returns true if the operand is false, and vice versa
-// test work 
-/* package main 
+// test work
+/* package main
 
 import "fmt"
 
@@ -147,6 +149,11 @@ func main () {
 	var i int = 7
 
 	fmt.Println(i < 10  && i < 20) // true
-	fmt.Println(i < 7 || i < 10) // true 
+	fmt.Println(i < 7 || i < 10) // true
 	fmt.Println(!(i < 7 || i < 10 )) // false
 } */
+
+// 5. Bitwise Operators
+// are used on binaryu numbers
+// check the assignment operators examples
+// &, |, ^, <<, >>,
