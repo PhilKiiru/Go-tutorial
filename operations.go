@@ -3,13 +3,13 @@ package main
 import "fmt"
 
 func main () {
-	var i int = 5 
-	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
-	fmt.Printf("The value of 3 to base 2 is: %03b \n", 3)
+	var i int = 6
+	fmt.Printf("The value of 6 to base 2 is: %b \n", i)
+	fmt.Printf("The value of 2 to base 2 is: %03b \n", 2)
 
-	i ^= 3
+	i ^= 2
 
-	fmt.Printf("The value of i using the XOR operator is: %03b \n", i)
+	fmt.Printf("The value of i is now: %b \n", i)
 }
 
 // Operators are used to perform oprations on values and variables.
