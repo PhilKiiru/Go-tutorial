@@ -3,13 +3,13 @@ package main
 import "fmt"
 
 func main () {
-	var i int = 6
-	fmt.Printf("The value of 6 to base 2 is: %b \n", i)
-	fmt.Printf("The value of 2 to base 2 is: %03b \n", 2)
+	var i int = 5 
 
-	i ^= 2
+	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
 
-	fmt.Printf("The value of i is now: %b \n", i)
+	i >>= 2
+
+	fmt.Printf("The value now is: %03b", i)
 }
 
 // Operators are used to perform oprations on values and variables.
@@ -47,7 +47,7 @@ c. With -, the padding goes on the right.
 d. If the number is already longer than the width, nothing is added or cut.
 e. The value doesn't change, only how it looks. */
 
-// OR operator
+// OR operator (|=)
 /* package main 
 
 import "fmt"
@@ -79,3 +79,6 @@ func main () {
 	fmt.Printf("The value of i using the XOR operator is: %03b \n", i)
 } */ 
  
+// >> (Right shift operator)
+/* shifts the bits of the first operand to the right by the number of positions specified by the second operand. 
+The leftmost bits are filled with 0s. */
