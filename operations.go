@@ -5,11 +5,11 @@ import "fmt"
 func main () {
 	var i int = 5 
 
-	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
+	fmt.Printf("The value of 5 to bae 2 is: %b \n", i)
 
-	i >>= 2
+	i <<= 3
 
-	fmt.Printf("The value now is: %03b", i)
+	fmt.Printf("The value for i is now: %b", i)
 }
 
 // Operators are used to perform oprations on values and variables.
@@ -82,3 +82,38 @@ func main () {
 // >> (Right shift operator)
 /* shifts the bits of the first operand to the right by the number of positions specified by the second operand. 
 The leftmost bits are filled with 0s. */
+// Right shift (>>) pushes all the bits to the right. Bits that fall off the end are gone
+// >> divides by 2 each time (bits fall off the right) and zeros fill in on the left
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	var i int = 5 
+
+	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
+
+	i >>= 2
+
+	fmt.Printf("The value now is: %03b", i)
+} */
+
+// <<= is a left shift. 
+// It pushes all the bits to the left and fills the empty spots on the right with zeros.
+// << multiplies by 2 each time (zeros are added on the right).
+// test work
+/* package main 
+
+import "fmt"
+
+func main () {
+	var i int = 5 
+
+	fmt.Printf("The value of 5 to bae 2 is: %b \n", i)
+
+	i <<= 3
+
+	fmt.Printf("The value for i is now: %b", i)
+} */
+
