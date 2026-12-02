@@ -3,29 +3,28 @@ package main
 import "fmt"
 
 func main () {
-	var i int = 5 
+	var x int = 100
 
-	fmt.Printf("The value of 5 to bae 2 is: %b \n", i)
-
-	i <<= 3
-
-	fmt.Printf("The value for i is now: %b", i)
+	fmt.Println(x > 90 && x < 200) // true 
+	fmt.Println(x < 1 || x > 1000) // false 
+	fmt.Println(!(x > 60 && x > 1)) // false 
 }
 
 // Operators are used to perform oprations on values and variables.
-// 1. Arithmetic Operators	
+// 1. Arithmetic Operators
 // + addition
 // - subtraction
 // * mutliplication
-// / division 
+// / division
 // % modulus - returns the remainder of a division
-// ++ increment by 1 
-// -- decrement by 1 
+// ++ increment by 1
+// -- decrement by 1
 
 //2. Assignment Operators
-// used to assign values to variables 
-// &= And assignment operator, x &= 3 is equivalent to x = x & 3\
-/* package main 
+// used to assign values to variables
+// =, +=, -=, *=, /=, %=, &=, |=, ^=, <<=, >>=
+// &= And assignment operator, x &= 3 is equivalent to x = x & 3
+/* package main
 
 import "fmt"
 
@@ -48,15 +47,15 @@ d. If the number is already longer than the width, nothing is added or cut.
 e. The value doesn't change, only how it looks. */
 
 // OR operator (|=)
-/* package main 
+/* package main
 
 import "fmt"
 
 func main () {
 	var i int = 6
 
-	fmt.Printf("The value of 6 to base 2 is: %04b \n", i) // 0110 
-	fmt.Printf("The value of 4 to base 2 is: %04b \n", 4) // 0100 
+	fmt.Printf("The value of 6 to base 2 is: %04b \n", i) // 0110
+	fmt.Printf("The value of 4 to base 2 is: %04b \n", 4) // 0100
 
 	i |= 4
 
@@ -64,33 +63,33 @@ func main () {
 } */
 
 // XOR Operator (^=) - The rule: a result bit is 1 only if the two bits are different. If they're the same, it's 0.
-// test work 
-/* package main 
+// test work
+/* package main
 
 import "fmt"
 
 func main () {
-	var i int = 5 
+	var i int = 5
 	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
 	fmt.Printf("The value of 3 to base 2 is: %03b \n", 3)
 
 	i ^= 3
 
 	fmt.Printf("The value of i using the XOR operator is: %03b \n", i)
-} */ 
- 
+} */
+
 // >> (Right shift operator)
-/* shifts the bits of the first operand to the right by the number of positions specified by the second operand. 
+/* shifts the bits of the first operand to the right by the number of positions specified by the second operand.
 The leftmost bits are filled with 0s. */
 // Right shift (>>) pushes all the bits to the right. Bits that fall off the end are gone
 // >> divides by 2 each time (bits fall off the right) and zeros fill in on the left
-// test work 
-/* package main 
+// test work
+/* package main
 
 import "fmt"
 
 func main () {
-	var i int = 5 
+	var i int = 5
 
 	fmt.Printf("The value of 5 to base 2 is: %b \n", i)
 
@@ -99,16 +98,16 @@ func main () {
 	fmt.Printf("The value now is: %03b", i)
 } */
 
-// <<= is a left shift. 
+// <<= is a left shift.
 // It pushes all the bits to the left and fills the empty spots on the right with zeros.
 // << multiplies by 2 each time (zeros are added on the right).
 // test work
-/* package main 
+/* package main
 
 import "fmt"
 
 func main () {
-	var i int = 5 
+	var i int = 5
 
 	fmt.Printf("The value of 5 to bae 2 is: %b \n", i)
 
@@ -117,3 +116,37 @@ func main () {
 	fmt.Printf("The value for i is now: %b", i)
 } */
 
+// 3. Comparison Operators
+// used to compare 2 values
+/* package main
+
+import "fmt"
+
+func main () {
+	var i int = 5
+	var j int = 3
+
+	fmt.Println(i == j)
+	fmt.Println(i > j)
+	fmt.Println(i < j)
+	fmt.Println(i >= j)
+	fmt.Println(i <= j)
+
+} */
+
+// 4. Logical Operators
+// Logical and: && (AND) - returns true if both operands are true
+// Logical or: || (OR) - returns true if at least one operand is true
+// Logical not: ! (NOT) - returns true if the operand is false, and vice versa
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	var i int = 7
+
+	fmt.Println(i < 10  && i < 20) // true
+	fmt.Println(i < 7 || i < 10) // true 
+	fmt.Println(!(i < 7 || i < 10 )) // false
+} */
