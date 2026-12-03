@@ -3,14 +3,15 @@ package main
 import "fmt"
 
 func main() {
-	temperature := 35
+	x := 89
 
-	if temperature < 30 {
-		fmt.Println("It is cold!!")
-	} else if temperature > 30 {
-		fmt.Println("It is hot!!")
+	if x < 140 {
+		fmt.Println("The number is big")
+		if x < 123 {
+			fmt.Println("The number is also big")
+		}
 	} else {
-		fmt.Println("It is burning like hell !!")
+		fmt.Println("The number is small")
 	}
 }
 
@@ -25,3 +26,40 @@ func main() {
 
 // 3. else if statement
 // used to execute a code block if the first condition is false and the second condition is true
+// if the condition1 and condition2 ar true, only the first condtion is executed.
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	y := 46
+
+	if y > 23 {
+		fmt.Println("Hello!")
+	} else if y < 50 {
+		fmt.Println("Hi!")
+	} else {
+		fmt.Println("Saseni!")
+	}
+} */
+
+// Nested if statement
+// Occurs where an if statement is inside another if statement
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	x := 89
+
+	if x < 140 {
+		fmt.Println("The number is big")
+		if x < 123 {
+			fmt.Println("The number is also big")
+		}
+	} else {
+		fmt.Println("The number is small")
+	}
+} */
