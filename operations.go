@@ -1,14 +1,19 @@
 package main
+
 import "fmt"
+
 func main() {
+	var x = 9
+	var y = 10
 
-  var x = 9
-  var y = 8
+	fmt.Printf("The value of x to base 2 is: %b \n", x)
+	fmt.Printf("The value of y to base 2 is: %b \n", y)
 
-  fmt.Printf("x = %b\n",x)
-  fmt.Printf("y = %b\n",y)
-    
-  fmt.Printf("x ^ y is %b\n",x ^ y)
+	var z = x ^ y
+	var t = z << 2
+
+	fmt.Printf("The value of z to base 2 is: %b \n", z)
+	fmt.Printf("The value of t to base 2 is now: %b \n", t)
 }
 
 // Operators are used to perform oprations on values and variables.
@@ -157,3 +162,24 @@ func main () {
 // are used on binaryu numbers
 // check the assignment operators examples
 // &, |, ^, <<, >>,
+
+// Go doesn't pad zeros on the right, because 1000 would be a different number from 1
+// If you want zeros at the end of the number itself, that's a left shift
+// test work
+/* package main
+
+import "fmt"
+
+func main() {
+	var x = 9
+	var y = 10
+
+	fmt.Printf("The value of x to base 2 is: %b \n", x)
+	fmt.Printf("The value of y to base 2 is: %b \n", y)
+
+	var z = x ^ y
+	var t = z << 2
+
+	fmt.Printf("The value of z to base 2 is: %b \n", z)
+	fmt.Printf("The value of t to base 2 is now: %b \n", t)
+} */
