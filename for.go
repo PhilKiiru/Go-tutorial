@@ -1,0 +1,65 @@
+package main 
+
+import "fmt"
+
+func main () {
+	for i := 10; i < 100; i += 10 {
+		if i == 50 {
+			break
+		}
+
+		fmt.Println(i)
+	}
+}
+
+
+// for loop loops through a block of code a number of times 
+// for loop is the only loop statement in 
+// Iteration is an execution of a loop
+// for loop can take up to 3 statements (initialization, condition, increment/decrement) eg: i:=0; i < 5; i++
+/* statement2 is the condition that is evaluated before each iteration of the loop. 
+If the condition evaluates to true, the loop continues. If it evaluates to false, the loop ends. */
+// test work
+/*package main 
+
+import "fmt"
+
+func main () {
+	for i := 0; i < 5; i++ {
+		fmt.Println(i)
+	}
+ */
+
+ // continue statement 
+ // used to skip the current iteration of a loop and continue with the next iteration
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	for i := 7; i <= 15; i++ {
+		if i == 11 {
+			continue
+		}
+		fmt.Println(i)
+	}
+} */
+
+// break statement 
+// used to break or terminate a loop or switch statement before it has completed all its iterations
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	for i := 0; i < 5; i++ {
+		if i == 3 {
+			break
+		}
+		fmt.Println(i)
+	}
+} */
+
+// NB: continue and break statements are used with conditions 
