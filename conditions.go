@@ -1,18 +1,22 @@
-package main
+package main 
 
 import "fmt"
 
-func main() {
-	x := 89
+func main () {
+	x := 100
 
-	if x < 140 {
-		fmt.Println("The number is big")
-		if x < 123 {
-			fmt.Println("The number is also big")
+	if x > 100 {
+		fmt.Println("The number is big!")
+		
+		if x == 200 {
+			fmt.Println("The number is also big!")
 		}
+	} else if x > 90 {
+		fmt.Println("The number is small!")
 	} else {
-		fmt.Println("The number is small")
+		fmt.Println("The number is smaller!")
 	}
+
 }
 
 // conditional statements are used to perform actions based on different conditions.
