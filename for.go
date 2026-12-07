@@ -4,19 +4,9 @@ import "fmt"
 
 func main () {
 	for i := 0; i < 5; i++ {
-		if i == 3{
-			continue
+		for j := 0; j < 3; j ++ {
+			fmt.Println(i, j)
 		}
-
-		fmt.Println(i)
-	}
-
-	for j := 0; j < 10; j++ {
-		if j == 7 {
-			break
-		}
-
-		fmt.Println(j) 
 	}
 }
 
