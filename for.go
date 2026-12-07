@@ -3,9 +3,12 @@ package main
 import "fmt"
 
 func main () {
-	for i := 0; i < 3; i++ {
-		for j := 0; j < 5; j ++ {
-			fmt.Println(i, j)
+	adj := []string{"Fast", "Speed", "Boost"}
+	cars := []string{"Toyota", "Honda", "Benz", "Mazda"}
+
+	for i:= 0; i < len(adj); i++ {
+		for j := 0; j < len(cars); j++ {
+			fmt.Println(adj[i], cars[j])
 		}
 	}
 }
