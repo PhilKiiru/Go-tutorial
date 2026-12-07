@@ -3,12 +3,20 @@ package main
 import "fmt"
 
 func main () {
-	for i := 10; i < 100; i += 10 {
-		if i == 50 {
-			break
+	for i := 0; i < 5; i++ {
+		if i == 3{
+			continue
 		}
 
 		fmt.Println(i)
+	}
+
+	for j := 0; j < 10; j++ {
+		if j == 7 {
+			break
+		}
+
+		fmt.Println(j) 
 	}
 }
 
@@ -63,3 +71,8 @@ func main () {
 } */
 
 // NB: continue and break statements are used with conditions 
+
+// Nested loops 
+// it is posible to put a loop inside another loop.
+// the inner loop restarts and finishes completely on every pass of the outer loop. 
+// The outer loop moves forward only when the inner loop is done.
