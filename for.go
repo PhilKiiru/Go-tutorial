@@ -100,3 +100,49 @@ func main () {
 // the inner loop restarts and finishes completely on every pass of the outer loop.
 // the inner loop will be executed for each iteration of the outer loop.
 // The outer loop moves forward only when the inner loop is done.
+// test work 
+/* package main
+
+import "fmt"
+
+func main() {
+	hominins := []string{"Homo", "Australopithecus", "Ardipithecus"}
+	subHumans := []string{"Sapiens", "Tugenensis", "Erectus", "Habilis", "Kadabba", "Ramidus", "Afarensis", "Africanus"}
+
+	for i := 0; i < len(hominins); i++ {
+		if i == 1 {
+			break
+		}
+		for j := 0; j < len(subHumans); j++ {
+			if j == 1 || j == 4 || j == 5 || j == 6 || j == 7 {
+				continue
+			}
+
+			fmt.Println(hominins[i], subHumans[j])
+		}
+	}
+
+	for i := 1; i < len(hominins); i++ {
+		if i == 2 {
+			break
+		}
+
+		for j := 1; j < len(subHumans); j++ {
+			if j < 6 {
+				continue
+			}
+
+			fmt.Println(hominins[i], subHumans[j])
+		}
+	}
+
+	for i := 2; i < len(hominins); i++ {
+		for j := 4; j < len(subHumans); j++ {
+			if j < 4 || j >= 6 {
+				continue
+			}
+
+			fmt.Println(hominins[i], subHumans[j])
+		}
+	}
+} */
