@@ -2,45 +2,11 @@ package main
 
 import "fmt"
 
-func main() {
-	hominins := []string{"Homo", "Australopithecus", "Ardipithecus"}
-	subHumans := []string{"Sapiens", "Tugenensis", "Erectus", "Habilis", "Kadabba", "Ramidus", "Afarensis", "Africanus"}
+func main () {
+	animals := []string{"Cow", "Dog", "Sheep", "Spider"}
 
-	for i := 0; i < len(hominins); i++ {
-		if i == 1 {
-			break
-		}
-		for j := 0; j < len(subHumans); j++ {
-			if j == 1 || j == 4 || j == 5 || j == 6 || j == 7 {
-				continue
-			}
-
-			fmt.Println(hominins[i], subHumans[j])
-		}
-	}
-
-	for i := 1; i < len(hominins); i++ {
-		if i == 2 {
-			break
-		}
-
-		for j := 1; j < len(subHumans); j++ {
-			if j < 6 {
-				continue
-			}
-
-			fmt.Println(hominins[i], subHumans[j])
-		}
-	}
-
-	for i := 2; i < len(hominins); i++ {
-		for j := 4; j < len(subHumans); j++ {
-			if j < 4 || j >= 6 {
-				continue
-			}
-
-			fmt.Println(hominins[i], subHumans[j])
-		}
+	for anim, als := range animals {
+		fmt.Println(anim, als)
 	}
 }
 
@@ -144,5 +110,49 @@ func main() {
 
 			fmt.Println(hominins[i], subHumans[j])
 		}
+	}
+} */
+
+// Range Keyword 
+// Used to iterate more easily through elements of an array, slice and map 
+// it returns both the index(idx) and the value(val)
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	fruits := []string{"Mango", "Apple", "Watermelon", "Banana"}
+
+	for index, value := range fruits {
+		fmt.Println(index, value)
+	}
+} */
+
+// you can name the index and values the way you want 
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	animals := []string{"Cow", "Dog", "Sheep", "Spider"}
+
+	for anim, als := range animals {
+		fmt.Println(anim, als)
+	}
+} */
+
+// to only show the value or the index, one can omit the other using an underscoore(_)
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	cities := []string{"Nairobi", "Kisumu", "Mombasa", "Murang'a"}
+
+	for _, value := range cities {
+		fmt.Println(value)
 	}
 } */

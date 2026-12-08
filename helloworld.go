@@ -27,6 +27,7 @@ func main () {
 // var can be used outside a function
 // const can be used outside a function
 // \n creates new lines
+// \t creates a tab space
 // Printf = format with %v, %T, %d, %s, etc., and you add \n yourself
 // %v is used to print the VALUE of arguments
 // %T is used to print the TYPE of arguments
