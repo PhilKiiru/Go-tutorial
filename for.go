@@ -1,27 +1,57 @@
-package main 
+package main
 
 import "fmt"
 
-func main () {
-	adj := []string{"Fast", "Speed", "Boost"}
-	cars := []string{"Toyota", "Honda", "Benz", "Mazda"}
+func main() {
+	hominins := []string{"Homo", "Australopithecus", "Ardipithecus"}
+	subHumans := []string{"Sapiens", "Tugenensis", "Erectus", "Habilis", "Kadabba", "Ramidus", "Afarensis", "Africanus"}
 
-	for i:= 0; i < len(adj); i++ {
-		for j := 0; j < len(cars); j++ {
-			fmt.Println(adj[i], cars[j])
+	for i := 0; i < len(hominins); i++ {
+		if i == 1 {
+			break
+		}
+		for j := 0; j < len(subHumans); j++ {
+			if j == 1 || j == 4 || j == 5 || j == 6 || j == 7 {
+				continue
+			}
+
+			fmt.Println(hominins[i], subHumans[j])
+		}
+	}
+
+	for i := 1; i < len(hominins); i++ {
+		if i == 2 {
+			break
+		}
+
+		for j := 1; j < len(subHumans); j++ {
+			if j < 6 {
+				continue
+			}
+
+			fmt.Println(hominins[i], subHumans[j])
+		}
+	}
+
+	for i := 2; i < len(hominins); i++ {
+		for j := 4; j < len(subHumans); j++ {
+			if j < 4 || j >= 6 {
+				continue
+			}
+
+			fmt.Println(hominins[i], subHumans[j])
 		}
 	}
 }
 
-
-// for loop loops through a block of code a number of times 
-// for loop is the only loop statement in 
+// for loop loops through a block of code a number of times
+// for loop is the only loop statement in
 // Iteration is an execution of a loop
 // for loop can take up to 3 statements (initialization, condition, increment/decrement) eg: i:=0; i < 5; i++
-/* statement2 is the condition that is evaluated before each iteration of the loop. 
+/* statement2 is the condition that is evaluated before each iteration of the loop.
 If the condition evaluates to true, the loop continues. If it evaluates to false, the loop ends. */
 // test work
-/*package main 
+/*package main
 
 import "fmt"
 
@@ -29,12 +59,12 @@ func main () {
 	for i := 0; i < 5; i++ {
 		fmt.Println(i)
 	}
- */
+*/
 
- // continue statement 
- // used to skip the current iteration of a loop and continue with the next iteration
-// test work 
-/* package main 
+// continue statement
+// used to skip the current iteration of a loop and continue with the next iteration
+// test work
+/* package main
 
 import "fmt"
 
@@ -47,10 +77,10 @@ func main () {
 	}
 } */
 
-// break statement 
+// break statement
 // used to break or terminate a loop or switch statement before it has completed all its iterations
-// test work 
-/* package main 
+// test work
+/* package main
 
 import "fmt"
 
@@ -63,9 +93,10 @@ func main () {
 	}
 } */
 
-// NB: continue and break statements are used with conditions 
+// NB: continue and break statements are used with conditions
 
-// Nested loops 
+// Nested loops
 // it is posible to put a loop inside another loop.
-// the inner loop restarts and finishes completely on every pass of the outer loop. 
+// the inner loop restarts and finishes completely on every pass of the outer loop.
+// the inner loop will be executed for each iteration of the outer loop.
 // The outer loop moves forward only when the inner loop is done.
