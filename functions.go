@@ -1,16 +1,14 @@
-package main
+package main 
 
 import "fmt"
 
-func myFamily(fname string, age int) {
-	fmt.Println(fname, "is", age, "years old")
+func myFunctions(x int, y int) (result int) {
+	result = x * y 
+	return
 }
 
-func main() {
-	myFamily("Robinson", 35)
-	myFamily("Benson", 54)
-	myFamily("Duncan", 25)
-	myFamily("Jane", 12)
+func main () {
+	fmt.Println(myFunctions(100, 60))
 }
 
 // function is a block of tstatement that can be used repeatedly in a program
@@ -54,4 +52,54 @@ func main () {
 } */
 
 // NB: when using multiple parameters, the number of arguments and parameters should match
-// and arguments should be pased in the same order as the parameters
+// and arguments should be passed in the same order as the parameters
+// test work 
+/* package main 
+
+import "fmt"
+
+func myCars(model string, year int) { // paramters
+	fmt.Println("This", model, "was built in the year", year) 
+}
+
+func main () {
+	myCars("Benz", 2001)
+	myCars("Toyota", 2015)
+	myCars("BMW", 2030)
+	myCars("TATA", 1999)
+
+} */
+
+// Return values 
+// a function can return a value to the caller
+// define the data type of the return value after the parameters in the function definition
+// use tye return keyword inside the function
+// test work
+/* package main 
+
+import "fmt"
+
+func myFunctions(x int, y int)int{
+	return x + y
+}
+
+func main () {
+	fmt.Println(myFunctions(10, 20))
+} */
+
+// Named Return values 
+// one can name the retrn values of a function 
+// the return value returns a naked return (meaning that it it doesn't  specify the variable name)
+// test work 
+/* package main 
+
+import "fmt"
+
+func myFunctions(x int, y int) (result int) {
+	result = x * y 
+	return
+}
+
+func main () {
+	fmt.Println(myFunctions(100, 60))
+} */
