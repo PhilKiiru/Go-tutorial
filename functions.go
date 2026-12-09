@@ -2,16 +2,19 @@ package main
 
 import "fmt"
 
-func myFunctions(x int, y int) (result int) {
-	result = x * y 
+func myFunctions(x int, y string) (number int, text string) {
+	number = x + 4
+	text = y + "World!"
 	return
 }
 
 func main () {
-	fmt.Println(myFunctions(100, 60))
+	a, b := myFunctions(5, "Hello ")
+	fmt.Println(a, b)
+
 }
 
-// function is a block of tstatement that can be used repeatedly in a program
+// function is a block of statement that can be used repeatedly in a program
 // function will not be executed when a page loads.
 // function will be executed when it is called or invoked.
 // To call the function, just write the name followed b the paranthesis () and the function will be executed.
@@ -103,3 +106,71 @@ func myFunctions(x int, y int) (result int) {
 func main () {
 	fmt.Println(myFunctions(100, 60))
 } */
+
+// the return statement can specify the variable name to be returned 
+// test work 
+/* package main 
+
+import "fmt"
+
+func myFunctions(x int, y int) (results int) {
+	results = x - y 
+	return results
+}
+
+func main () {
+	fmt.Println(myFunctions(20, 15))
+} */
+
+// one can also store a return value in a variable 
+// test work 
+/* package main 
+
+import "fmt"
+
+func myFunctions(x int, y int) (answer int) {
+	answer = x + y 
+	return
+}
+
+func main () {
+	total := myFunctions(10, 20)
+	fmt.Println(total)
+} */ 
+
+// Multiple return values 
+// Go funtions can return multiple values
+// test work 
+/* package main
+
+import "fmt"
+
+func myFunctions(x int, y string) (number int, test string) {
+	number = x * x
+	test = y + "Tchadensis"
+	return 
+}
+
+func main () {
+	fmt.Println(myFunctions(5, "Sahelanthropus "))
+} */
+
+// one can store the multiple return values in variables
+// test work 
+/* package main 
+
+import "fmt"
+
+func myFunctions(x int, y string) (number int, text string) {
+	number = x + 4
+	text = y + "World!"
+	return
+}
+
+func main () {
+	a, b := myFunctions(5, "Hello ")
+	fmt.Println(a, b)
+
+} */
+
+
