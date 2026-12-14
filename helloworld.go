@@ -1,14 +1,14 @@
-package main 
+package main
 
 import "fmt"
 
-func main () {
-	slice1 := []int{1,2,3,4,5,6,7,8,9,10,11,12,1,3,14,15}
+func main() {
+	slice1 := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 3, 14, 15}
 	fmt.Println(slice1)
 	fmt.Println(len(slice1))
 	fmt.Println(cap(slice1))
 
-	neededNumbers := slice1[:len(slice1) - 13]
+	neededNumbers := slice1[:len(slice1)-13]
 	numberCopy := make([]int, len(neededNumbers))
 	copy(numberCopy, neededNumbers)
 
@@ -34,6 +34,8 @@ func main () {
 // %% is used to show the percentage
 // %#v is used to print the Go-syntax format of the value
 // Use Println for quick output and Printf when you want to control the layout.
+// NB: Println does not need a format specifier (eg: Println(a))
+// NB: Printf needs a format specifier (eg: Printf("%v \n", a))
 
 //test work
 /* func main () {
@@ -194,7 +196,7 @@ func main () {
 
 // :5 means slicing from the beginning of the slice up to index 5 (excluding index 5)
 // copy(destination, source)
-// test work 
+// test work
 /* package main
 
 import "fmt"
