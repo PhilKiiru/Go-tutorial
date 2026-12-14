@@ -1,27 +1,23 @@
-package main
+package main 
 
 import "fmt"
 
-func main() {
-	var a = make(map[string]string)
+func main () {
+	var a = map[string]int{"firstname" : 1, "lastname" : 2, "age" : 3, "location" : 4}
 
-	a["firstName"] = "Kiiru"
-	a["lastName"] = "Maina"
-	a["age"] = "48"
-	a["location"] = ""
+	for k,v := range a {
+		fmt.Printf("%v: %v \n", k,v)
+	}
 
-	fmt.Println(a)
+	var b [] string
+	b = append(b, "firstname", "lastname", "age", "location")
 
-	value1, ok1 := a["firstName"]
-	valkab, ose := a["location"]
-	value2, ok2 := a["job"]
-	_, ok3 := a["Age"]
+	for _, j := range b {
+		fmt.Printf("%v: %v \n", j, a[j]) // a[j] looks that name up in the map to get its number.
+	}
 
-	fmt.Println(value1, ok1)
-	fmt.Println(valkab, ose)
-	fmt.Println(value2, ok2)
-	fmt.Println(ok3)
 }
+
 
 // Maps
 // Used to store data values in key:value pairs
@@ -205,4 +201,44 @@ func main () {
 	fmt.Println(valkab, ose)
 	fmt.Println(value2, ok2)
 	fmt.Println(ok3)
+} */
+
+// Maps are References 
+// Maps are references to hash tables.
+// If two map variables refer to the same hash table, changing the content of one variable affect the content of the other.
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	var a = map[string]string{"firstName" : "Kiiru", "lastName" : "Mucangi", "location" : "Kangema", "age" : "67"}
+	b := a // b is a reference to the same hash table as a
+
+	fmt.Println(a)
+	fmt.Println(b)
+
+
+	b["lastName"] = "Kuria"
+
+	fmt.Println(a)
+	fmt.Println(b)
+
+} */
+
+// Iterate over a map 
+// use the range keyword to iterate over a map 
+// The order is random. It can be different every time you run it.
+// k,v means key and value and can be named depending on someone's choice
+// test work 
+/* package main 
+
+import "fmt"
+
+func main () {
+	var a = map[string]string{"firstName" : "Mbare", "lastName" : "Phil", "location" : "Kanorero", "age" : "40"}
+
+	for k, v := range a {
+		fmt.Println(k,v)
+	}
 } */
