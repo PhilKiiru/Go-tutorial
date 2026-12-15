@@ -44,8 +44,8 @@ func main () {
 }
 // Struct (Structure)
 // used to store multiple values of different data types in to a single variable.
-// to access any mbeer of a struct use a (.) dot operator
-// pers is paramter while Person is the type jus like saying (x int) in a function.
+// to access any member of a struct use a (.) dot operator
+// pers is paramter while Person is the type just like saying (x int) in a function.
 // The only difference is the type. int is built into Go, and Person is a type you created with struct.
 // test work 
 /* package main 

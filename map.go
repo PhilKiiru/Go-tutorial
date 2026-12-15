@@ -3,21 +3,23 @@ package main
 import "fmt"
 
 func main () {
-	var a = map[string]int{"firstname" : 1, "lastname" : 2, "age" : 3, "location" : 4}
+	var a = map[string]int{"one" : 1, "two" : 2, "three" : 3, "four" : 4}
 
 	for k,v := range a {
-		fmt.Printf("%v: %v \n", k,v)
+		fmt.Printf("%v : %v " , k,v)
 	}
 
-	var b [] string
-	b = append(b, "firstname", "lastname", "age", "location")
+	fmt.Println() // between the loops ends the first line.
+
+	var b [] string // defininmg the order 
+	b = append(b, "one", "two", "three", "four")
 
 	for _, j := range b {
-		fmt.Printf("%v: %v \n", j, a[j]) // a[j] looks that name up in the map to get its number.
+		fmt.Printf("%v : %v ", j, a[j]) // a[j] looks that name up in the map to get its number.
 	}
 
-}
 
+}
 
 // Maps
 // Used to store data values in key:value pairs
@@ -203,11 +205,11 @@ func main () {
 	fmt.Println(ok3)
 } */
 
-// Maps are References 
+// Maps are References
 // Maps are references to hash tables.
 // If two map variables refer to the same hash table, changing the content of one variable affect the content of the other.
-// test work 
-/* package main 
+// test work
+/* package main
 
 import "fmt"
 
@@ -226,12 +228,12 @@ func main () {
 
 } */
 
-// Iterate over a map 
-// use the range keyword to iterate over a map 
+// Iterate over a map
+// use the range keyword to iterate over a map
 // The order is random. It can be different every time you run it.
 // k,v means key and value and can be named depending on someone's choice
-// test work 
-/* package main 
+// test work
+/* package main
 
 import "fmt"
 
@@ -241,4 +243,30 @@ func main () {
 	for k, v := range a {
 		fmt.Println(k,v)
 	}
+} */
+
+// Iterate Over Maps in a Specific Order
+// Maps are unordered data structures.
+// If you need to iterate over a map in a specific order, you must have a separate data structure that specifies that order.
+// test work
+/* package main
+
+import "fmt"
+
+func main () {
+	var a = map[string]int{"firstname" : 1, "lastname" : 2, "age" : 3, "location" : 4}
+
+	for k,v := range a {
+		fmt.Printf("%v: %v ", k,v)
+	}
+
+	fmt.Println() // between the loops ends the first line.
+
+	var b [] string // defining the order
+	b = append(b, "firstname", "lastname", "age", "location")
+
+	for _, j := range b {
+		fmt.Printf("%v: %v ", j, a[j]) // a[j] looks that name up in the map to get its number.
+	}
+
 } */
