@@ -93,6 +93,7 @@ func main () {
 
 // Named Return values
 // one can name the retrn values of a function
+// should have a return type specified after the parameters in the function definition
 // the return value returns a naked return (meaning that it it doesn't  specify the variable name)
 // test work
 /* package main
